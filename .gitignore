@@ -1,13 +1,24 @@
-.venv/
+# Environment
 .env
+.env.*
+!.env.example
+.venv/
+venv/
 
+# Python
 __pycache__/
 *.py[cod]
 
-.pytest_cache/
-.ipynb_checkpoints/
-.vscode/
-
+# Packaging
 build/
 dist/
 *.egg-info/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
