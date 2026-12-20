@@ -1,5 +1,4 @@
-<div align="center">
-<pre align="left">
+```text
   /\  /\  /\      ____            _
   ||  ||  ||     |  _ \ _ __ ___ | |_ ___  _____   _____  __
   ||  ||  ||     | |_) | '__/ _ \| __/ _ \/ _ \ \ / / _ \ \/ /
@@ -8,19 +7,19 @@
       ||
       ||
       \/
-</pre>
+```
+
+<div align="center">
 
 *Many minds. One voice.*
-
-[![Python](https://img.shields.io/badge/Python-3.12+-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![Version](https://img.shields.io/badge/version-0.1.0-lightgrey?style=flat-square)](https://github.com/chilldonald/proteovox)
-[![License](https://img.shields.io/badge/license-MIT-lightgrey?style=flat-square)](LICENSE)
 
 A terminal client for large language models.
 
 [Installation](#installation) · [Usage](#usage) · [Architecture](#architecture)
 
 </div>
+
+---
 
 ---
 
